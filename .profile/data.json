@@ -1,5 +1,5 @@
 {
- "key": "cff75aa9",
+ "key": "c6057125",
  "stars": 0,
  "contributions": 9,
  "repos": 1,
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
